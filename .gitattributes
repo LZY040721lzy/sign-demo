@@ -1,0 +1,7 @@
+# 统一换行符：所有文本文件一律 LF，避免在不同系统 checkout 时改变字节。
+# 这份项目的签名依赖报文的精确字节：testdata 里多一个 \r，签名就全变。
+* text=auto eol=lf
+
+# Windows 脚本保持 CRLF，方便双击和记事本打开。
+*.ps1 text eol=crlf
+*.bat text eol=crlf

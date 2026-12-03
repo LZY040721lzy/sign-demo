@@ -1,0 +1,20 @@
+# 编译产物
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# 编辑器
+.vscode/
+
+# 系统
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# 临时
+*.log
+/tmp/
